@@ -1,0 +1,62 @@
+# samples_biblical.txt  --  LatinLLM iter 100000 (n_loops=3), ckpt_best.pt
+# python src/sample_latin.py --start="in principio creauit deus caelum et terram" --num_samples 3 --max_new_tokens 200 --temperature 0.8 --top_k 50 --repetition_penalty 1.15 --seed 7
+
+✅ Loaded system config from E:\Tools\Github\Latin-LLM\src\latin_training_config.json
+Loading model from E:\Tools\Github\Latin-LLM\src\out-latin\ckpt_best.pt
+number of parameters: 31.78M
+Model loaded. Best recorded val loss: 4.0926 (iter 100000)
+🏛️  Latin GPT Sampling Configuration:
+   Device: cuda (bfloat16)
+   Compilation: disabled
+   TF32 optimization: enabled
+✅ Loading custom Latin tokenizer
+   Vocabulary size: 16000
+   Files: E:\Tools\Github\Latin-LLM\src\tokenizer_latin\vocab.json
+Starting with prompt: 'in principio creauit deus caelum et terram'
+
+Generating 3 samples with 200 tokens each:
+Temperature: 0.8, Top-k: 50, Top-p: None, Min-p: None
+Repetition penalty: 1.15, Stop at EOS: True
+Checkpoint: ckpt_best.pt (sha1[:12]=badc7ccb6277), seed: 7
+================================================================================
+
+--- Sample 1 ---
+in principio creauit deus caelum et terram.
+
+Augustine<|endoftext|>
+----------------------------------------
+
+--- Sample 2 ---
+in principio creauit deus caelum et terram et omnia quae in eis sunt in caelis et in terra, et omnem quidem creaturam uisibilem et sensibilem, omnem uero rerum omnium quas creauit rerum uisibilium sitas causas, etiam in animalibus ceteris quae uel in aquis uel aquis uiuunt et omnem  substantiam uisibilem uel sensibilem uel intellegibilem uel uisibilem, et quidquid in his naturis quae gignuntur siue animantur siue audiuntur praeter ista iam diximus.
+
+[VIII 4] Hoc etsi uerum est, sed aliter non ualet ut cum eas quae commemorantur tamen commemorentur ne in illis quidem rebus quae in aquis diluuio delentur atque in illo quoque quod in terra non agitur uel intellegi potuit uel expressius explicari possint haec sola uideamus.
+
+Manifestum est quippe quod spiritus sanctus ut intellegeretur admonuit dicens: Non ergo eritis sicut dii omnes et filii et spiritus sancti, cum ipse sit uirtus et diuinitas. Quia ergo filii hominis estis, etiam illic intellegamus esse spiritus sanctum
+----------------------------------------
+
+--- Sample 3 ---
+in principio creauit deus caelum et terram.
+
+et hoc erat uerbum in principio apud deum, et deus erat uerbum, factum est uerbum, et omnia per ipsum facta sunt, et sine ipso factum est nihil. quid est enim uerbum aliud est quam uerbum, quod uerbum sine ipso factum etiam in principio erat, idem uerbum quo uerbum caro factum est et habitauit in nobis?
+
+nolite, carissimi, existimare, quia deus uerbum caro factum est et habitauit in nobis; quia nisi uerbum caro factum esset, nec nisi uerbum caro factum diceretur, nec aliud quam uerbum dei caro factum esset, de corpore isto quod supra diximus non esset, sed fieret uerbum per quod facta sunt omnia. unde sicut sine uerbum uerbo caro factum est et habitauit in nobis, ita sine uerbum uerbo caro factum est et habitauit in nobis.
+
+nunc uelut quaeramus quid sit uerbum caro factum, cum uerbum caro factum sit, et quid sit uerbum dei, quomodo uel uerbum caro factum sit, non iam hoc quaerimus; sed scimus haec omnia quae uerbum caro facta sunt
+----------------------------------------
+
+Generated 3 samples successfully!
+
+Suggested Latin prompts to try:
+ 1. gallia est omnis diuisa in partes tres
+ 2. arma uirumque cano
+ 3. ueni, uidi, uici
+ 4. in principio erat uerbum
+ 5. senatus populusque romanus
+ 6. alea iacta est
+ 7. marcus tullius cicero
+ 8. imperator caesar
+ 9. res publica
+10. consul romanus
+
+To use a different prompt, modify the 'start' variable in E:\Tools\Github\Latin-LLM\src\sample_latin.py
+Or use: python3 sample_latin.py --start='your prompt here'

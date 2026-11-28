@@ -1,0 +1,30 @@
+[
+  {
+    "final_ce": 4.106491833925247,
+    "final_ce_ci95": [
+      4.086523570805788,
+      4.126381891131401
+    ],
+    "final_ppl": 60.73328096710201,
+    "objective_ce": 4.122714438438416,
+    "n_batches": 200,
+    "n_tokens_scored": 1638400,
+    "per_readout_ce": [
+      4.2022980260849,
+      4.107256478071212,
+      4.106491833925247
+    ],
+    "bits_per_byte": 1.3538529415150728,
+    "bytes_per_token": 4.375966711439922,
+    "label": "new-100k",
+    "data_dir": "E:\\Tools\\Github\\Latin-LLM\\src\\gpt_data_latin",
+    "split": "val",
+    "checkpoint": "src\\out-latin\\ckpt_best.pt",
+    "checkpoint_sha1": "badc7ccb627720d1fa0f2bf9b7b80b33eb788b60",
+    "iter_num": 100000,
+    "reported_best_val_loss": 4.092604637145996,
+    "block_size": 512,
+    "n_loops": 3,
+    "loop_loss_weighting": "linear"
+  }
+]

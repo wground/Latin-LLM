@@ -1,0 +1,72 @@
+# samples_caesar.txt  --  LatinLLM iter 100000 (n_loops=3), ckpt_best.pt
+# python src/sample_latin.py --start="gallia est omnis diuisa in partes tres" --num_samples 3 --max_new_tokens 200 --temperature 0.8 --top_k 50 --repetition_penalty 1.15 --seed 42
+
+✅ Loaded system config from E:\Tools\Github\Latin-LLM\src\latin_training_config.json
+Loading model from E:\Tools\Github\Latin-LLM\src\out-latin\ckpt_best.pt
+number of parameters: 31.78M
+Model loaded. Best recorded val loss: 4.0926 (iter 100000)
+🏛️  Latin GPT Sampling Configuration:
+   Device: cuda (bfloat16)
+   Compilation: disabled
+   TF32 optimization: enabled
+✅ Loading custom Latin tokenizer
+   Vocabulary size: 16000
+   Files: E:\Tools\Github\Latin-LLM\src\tokenizer_latin\vocab.json
+Starting with prompt: 'gallia est omnis diuisa in partes tres'
+
+Generating 3 samples with 200 tokens each:
+Temperature: 0.8, Top-k: 50, Top-p: None, Min-p: None
+Repetition penalty: 1.15, Stop at EOS: True
+Checkpoint: ckpt_best.pt (sha1[:12]=badc7ccb6277), seed: 42
+================================================================================
+
+--- Sample 1 ---
+gallia est omnis diuisa in partes tres;
+
+alteri ex iis quae ex uino aut aqua coactis sunt, quia saliua in eadem parte auris est, oculi in obtutu sunt. Ac ne superiores quidem febris solae sunt, quae uel digerunt uel contrahunt uel resoluunt. Cui rei non multum, sed prope locus quoque ipse est.
+Nam et adstrictum, ut aliud curat, corpus alit, et in alio saepe discit, ut ualentius excrearet, quod ex distentione neruorum fit, ut caro emortuis aliquis egereretur, ex quibus, si quid umoris concretum est, eximi non potest, utique ex aqua mulsa uel ex aquam frigidam debet; deinde opus est exercitatione et gestatione corporis, praecipueque aqua calida.
+Sanguis quoque mittendus in aluum est, qui diluitur somno, qui excitatur, isque, quibus neruis id permulcetur, interdum etiam resoluitur sic
+----------------------------------------
+
+--- Sample 2 ---
+gallia est omnis diuisa in partes tres, nam est alba.
+
+secunda pars quae in media parte habet aliquam partem, est bona.
+
+quarta pars quae in prima pars tenet partem eius, est bona.
+
+septem aliae partes sunt quae continentur sub uno termino, et singulae de una parte sunt, scilicet duae, una et una. tertia pars est una tantum est bona, sed quamuis ista sit uera omnis homo est bonus, tamen propter uarietatem nominum non ualet.
+
+septima pars est bona, quae incipit esse mala et incipit esse mala.
+
+quarta pars est bona propter multas diuersas rationes diuersorum generum, quae ponuntur in proposito ex quibus oritur notitia diuersarum specierum. aliae autem sunt istae quattuor species sui habent diuersa genera, id est, per unum genus, et per alium.
+
+decima pars habet tres species, id est, per unam speciem, quae habet medium in specie, quae est genus, scilicet aliud, quod continet tria genera ex quibus est, quod est quadruplex, et unus homo
+----------------------------------------
+
+--- Sample 3 ---
+gallia est omnis diuisa in partes tres.
+
+et ex his partibus, quae se inuicem continentes sunt, aliqua alia parte inpleri potest, quod tamen ei accidat non uidetur esse uerum; cum plus quam singula sint in partium partibus, quia ad quaedam, quae sunt utilia, materiae ratione consentiunt.
+
+ nam harmonia est nerui uel arteriae, uel in articulis neruisue uel in articulis: in omnibus longis, longa, breuis, uel in binis uel in quibusdam breuibus, neruis uel in capite uis omnis ad pubem inclinatur. haec et in omni alia parte corporis inpleri potest; sed> in hoc fere necessaria esse denuntiat.
+
+ est autem quaedam in articulis tenuis atque tumens dolor, maxime circa tempora neruorum aut articulorum; quod necesse est minus neruosum quam in curatione; quod necesse est in capite uel intra pubem potius quam circa ceruicem sit. quae res interdum breues quidem febres exigit, sed simul etiam plures access
+----------------------------------------
+
+Generated 3 samples successfully!
+
+Suggested Latin prompts to try:
+ 1. gallia est omnis diuisa in partes tres
+ 2. arma uirumque cano
+ 3. ueni, uidi, uici
+ 4. in principio erat uerbum
+ 5. senatus populusque romanus
+ 6. alea iacta est
+ 7. marcus tullius cicero
+ 8. imperator caesar
+ 9. res publica
+10. consul romanus
+
+To use a different prompt, modify the 'start' variable in E:\Tools\Github\Latin-LLM\src\sample_latin.py
+Or use: python3 sample_latin.py --start='your prompt here'

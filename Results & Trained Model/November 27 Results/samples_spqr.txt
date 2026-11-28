@@ -1,0 +1,80 @@
+# samples_spqr.txt  --  LatinLLM iter 100000 (n_loops=3), ckpt_best.pt
+# python src/sample_latin.py --start="senatus populusque romanus" --num_samples 3 --max_new_tokens 200 --temperature 0.8 --top_k 50 --repetition_penalty 1.15 --seed 99
+
+✅ Loaded system config from E:\Tools\Github\Latin-LLM\src\latin_training_config.json
+Loading model from E:\Tools\Github\Latin-LLM\src\out-latin\ckpt_best.pt
+number of parameters: 31.78M
+Model loaded. Best recorded val loss: 4.0926 (iter 100000)
+🏛️  Latin GPT Sampling Configuration:
+   Device: cuda (bfloat16)
+   Compilation: disabled
+   TF32 optimization: enabled
+✅ Loading custom Latin tokenizer
+   Vocabulary size: 16000
+   Files: E:\Tools\Github\Latin-LLM\src\tokenizer_latin\vocab.json
+Starting with prompt: 'senatus populusque romanus'
+
+Generating 3 samples with 200 tokens each:
+Temperature: 0.8, Top-k: 50, Top-p: None, Min-p: None
+Repetition penalty: 1.15, Stop at EOS: True
+Checkpoint: ckpt_best.pt (sha1[:12]=badc7ccb6277), seed: 99
+================================================================================
+
+--- Sample 1 ---
+senatus populusque romanus C. et 
+P.
+Scipionum
+suique 
+L.
+Scipionis
+censuram tertiam et Saguntinam et Syphacem Hannibalem. haec criminari
+se uno Humanissimo principe ciuitatis ad Poenum profecto, cum fremitus
+tribuni, quo iustius consuleretur, non
+consultarent, ne aut Saguntinis aut Hannibali eorum sociis res esset
+auxilio, et, si parum uellent, uiderent, si minus, legatos renuntiarent ueniretne ad
+consulem legati qui, quid sibi aduersus Carthaginienses,
+quotiens bellum esset indicendum, an satis esset ad praesidium periculi,
+quod pro re publica captis sit et quid in diem differretur, cum Hannibal iam in aciem
+egressus signa conferret et, quia nimis paratus imperio uidebatur, ad signa
+
+----------------------------------------
+
+--- Sample 2 ---
+senatus populusque romanus.
+tuae deinde leges, Philippi regum post mortem, tu potentissima tenes clade Romana; nec 
+meret, cur tibi quicquam ad hanc diem pertineat,
+quoniam Thracum sub tutela Graeciae fuerant. 
+sed hanc causam nondum esse a me introducta
+arguit res: non enim Thracum a me meritum, patres conscripti, sed Lacedaemoniorum a te
+duci, qui tam foede absumptos eos terra marique, cum reges Asiae eam
+deficere nollent, miserant. ego tamen nullum in ea ciuitate, quae modo Lacedaemoniis sit adscripta
+littera rei tantae audientis mihi reliquus est animus, ut me iam esse dicam non
+ciuitatis modo Romanae, sed ciuitatis etiam suae; quod si mihi ipsi tacentibus dis queri uideor, non me,
+quod, etsi non
+----------------------------------------
+
+--- Sample 3 ---
+senatus populusque romanus et legationes universi quae ad exploranda quaeque ad oppugnanda ierant iussi. Interim cum esset nuntiatum Hannibali alterum iam annum castris isset, id quod propius Neapolitanorum est, nihil hostium esse, nisi quod clausi
+tenerent in utrosque agros ea condicione qua Capuae mansissent quove loco essent traducere exercitum potuisse.
+
+nihil eorum Scipionis quod modo praeceptum erat convenire, ne, si Masinissae apud regem occupandum exercitusfuerit, tantum motum eo ad conciliandos animos Romanorum habeat, ut non ibi minus quam ad Carthaginienses profectum fremitu Italiae libertatem Romanam et libertatem metuat.
+
+Pauciores homines ordinis eius et inter auctores forte facti sunt: Masinissa cum Gadibus esset, virgis in forum deductus nec quo
+----------------------------------------
+
+Generated 3 samples successfully!
+
+Suggested Latin prompts to try:
+ 1. gallia est omnis diuisa in partes tres
+ 2. arma uirumque cano
+ 3. ueni, uidi, uici
+ 4. in principio erat uerbum
+ 5. senatus populusque romanus
+ 6. alea iacta est
+ 7. marcus tullius cicero
+ 8. imperator caesar
+ 9. res publica
+10. consul romanus
+
+To use a different prompt, modify the 'start' variable in E:\Tools\Github\Latin-LLM\src\sample_latin.py
+Or use: python3 sample_latin.py --start='your prompt here'

@@ -1,0 +1,94 @@
+# samples_virgil.txt  --  LatinLLM iter 100000 (n_loops=3), ckpt_best.pt
+# python src/sample_latin.py --start="arma uirumque cano" --num_samples 3 --max_new_tokens 200 --temperature 0.8 --top_k 50 --repetition_penalty 1.15 --seed 1337
+
+✅ Loaded system config from E:\Tools\Github\Latin-LLM\src\latin_training_config.json
+Loading model from E:\Tools\Github\Latin-LLM\src\out-latin\ckpt_best.pt
+number of parameters: 31.78M
+Model loaded. Best recorded val loss: 4.0926 (iter 100000)
+🏛️  Latin GPT Sampling Configuration:
+   Device: cuda (bfloat16)
+   Compilation: disabled
+   TF32 optimization: enabled
+✅ Loading custom Latin tokenizer
+   Vocabulary size: 16000
+   Files: E:\Tools\Github\Latin-LLM\src\tokenizer_latin\vocab.json
+Starting with prompt: 'arma uirumque cano'
+
+Generating 3 samples with 200 tokens each:
+Temperature: 0.8, Top-k: 50, Top-p: None, Min-p: None
+Repetition penalty: 1.15, Stop at EOS: True
+Checkpoint: ckpt_best.pt (sha1[:12]=badc7ccb6277), seed: 1337
+================================================================================
+
+--- Sample 1 ---
+arma uirumque cano, et pugnas inter utraque Poenus
+atque Halys, magnique Philippi terga profatis.
+Nam tibi maior eques; nostris quid amanti
+ausa, manus, ferrum Furiarum Auruncior ora?
+aut quae tam rabidos effudit Muluio colles
+Corsica? tam rapida est belli plaga nec tamen ictus
+increpit agricolae. Instat furor inguine Thracus.
+Haud ego dum caua me niueo tegit alite cornu,
+corruptos in terga rates et in arma ruentem
+Punicies clipei Minoum exurgeret agmen:
+quid si iners Classem Lyrnesia signa teneret,
+Sarmatas equitumque acies? Agat arma uirumque
+non Phrygii referant currus et mille per auras
+Sc
+----------------------------------------
+
+--- Sample 2 ---
+arma uirumque cano et teneris, Si forte quid obstet.
+Quisquis in has artes, quas nunc exercerier arte
+militi pro gnato soleo, mihi ferreus instat 685
+imperium et subiti iam tum tumulescere belli:
+nec mihi iam Danai tela aut genus omne Phrygumue,
+ante oculos magis hoc Troiae quam Tullus habebat.'
+obtrectans abero et fatis urbique favebo.
+
+Extemplo socios omnis in uerba mouentis 690
+cognatoque Anchisae genitore recepi;
+et nunc, si qua fides lanternis litora campis,
+si quid ob ingenium tam triste et triste mouetur,
+dicendum. nec plura loquor quam spiritus auris.
+ut primum Rutuli satis hinc apparuit hostem, 695
+consilium uerbis obtun
+----------------------------------------
+
+--- Sample 3 ---
+arma uirumque cano
+et non Phoebea facundum ad carmina Cera.
+Est mihi, si fas sit me sine amore loqui,
+cum bene me Gradiuum teneat Nemeaeus in aede
+Musa decens docta ludere qui didicit?
+Tam mea tum facies quam sint spectanda uidebis
+et quae te solum cognatis esse putet!
+Habet iste rubor nec se tibi nosse putetque,
+si modo non poterit dicere uerba malus.
+Ergo ego sum, si quis Veneris praesagia misit,
+aut illa Ausoniis signa dedere modis;
+te quoque cum monitu, tum toto carmine dices:
+hostibus et ducibus est uia nota tuis.
+Nunc age, nunc alios in aperta pericula casus
+mittamus molli tuta Latina uiae.
+Si fas est nobis aliquid committere falsum,
+inportuna meum carmina pectus erit!
+T
+----------------------------------------
+
+Generated 3 samples successfully!
+
+Suggested Latin prompts to try:
+ 1. gallia est omnis diuisa in partes tres
+ 2. arma uirumque cano
+ 3. ueni, uidi, uici
+ 4. in principio erat uerbum
+ 5. senatus populusque romanus
+ 6. alea iacta est
+ 7. marcus tullius cicero
+ 8. imperator caesar
+ 9. res publica
+10. consul romanus
+
+To use a different prompt, modify the 'start' variable in E:\Tools\Github\Latin-LLM\src\sample_latin.py
+Or use: python3 sample_latin.py --start='your prompt here'
